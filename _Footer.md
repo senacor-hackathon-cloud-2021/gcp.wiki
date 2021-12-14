@@ -1,1 +1,1 @@
-Copyright by Sebastian Neb
+Created during the Senacor Hackathon December 2021. Information provided might not be complete or correct.
