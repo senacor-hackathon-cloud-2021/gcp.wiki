@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the Senacor Cloud Container Hackathon 2021 and the corresponding Google Cloud Platform documentation!
 
 ## Goal
